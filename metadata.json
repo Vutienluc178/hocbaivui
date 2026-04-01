@@ -1,0 +1,5 @@
+{
+  "name": "MathFlash - Học Công Thức Toán",
+  "description": "Ứng dụng học tập công thức Toán học qua thẻ ghi nhớ (flashcards) với chế độ lặp lại ngắt quãng và hỗ trợ từ giáo viên.",
+  "requestFramePermissions": ["camera"]
+}
